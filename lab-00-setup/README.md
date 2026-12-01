@@ -44,4 +44,4 @@ Zeige hier, dass du die geforderten Elemente beherrschst: Überschriften, Listen
 
 ## 6. Quellen und Hilfsmittel
 
-*Gemini (KI) um mir zu helfen die Maven Version abrufen zu können.
+* Gemini (KI) um mir zu helfen die Maven Version abrufen zu können.
