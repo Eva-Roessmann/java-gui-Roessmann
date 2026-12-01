@@ -25,7 +25,8 @@ Freigabe für `gjarz` erteilt: ja
 
 Beschreibe in Stichworten, wie du das Programm angelegt und gestartet hast. Füge einen Screenshot der Ausgabe ein.
 
-![Ausgabe von HalloWelt](docs/hallo-welt.png)
+![Ausgabe von HalloWelt]<img width="1917" height="972" alt="hallo-welt png" src="https://github.com/user-attachments/assets/78827511-b720-446b-80f8-c836d3aa4aa8" />
+
 
 ## 4. Markdown-Elemente
 
