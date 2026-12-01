@@ -10,16 +10,16 @@
 
 | Werkzeug | Version |
 |---|---|
-| JDK | |
-| Maven | |
-| Git | |
-| VS Code | |
+| JDK | 25.0.5.1 |
+| Maven | 3.10.2 |
+| Git | 2.45.1.windows.1 |
+| VS Code | 1.148.0 |
 
 ## 2. Repository
 
 Link zu meinem Repository: https://github.com/Eva-Roessmann/java-gui-Roessmann/tree/main/lab-00-setup
 
-Freigabe für `gjarz` erteilt: ja / nein
+Freigabe für `gjarz` erteilt: ja
 
 ## 3. Hello World
 
