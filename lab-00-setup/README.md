@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Name | |
-| Klasse | |
-| Datum | |
+| Eva Rößmann | |
+| 2aAPC | |
+| 2026-11-30 | |
 
 ## 1. Meine Entwicklungsumgebung
 
@@ -17,7 +17,7 @@
 
 ## 2. Repository
 
-Link zu meinem Repository:
+Link zu meinem Repository: https://github.com/Eva-Roessmann/java-gui-Roessmann/tree/main/lab-00-setup
 
 Freigabe für `gjarz` erteilt: ja / nein
 
