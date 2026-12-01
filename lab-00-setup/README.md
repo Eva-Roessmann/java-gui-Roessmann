@@ -23,7 +23,11 @@ Freigabe für `gjarz` erteilt: ja
 
 ## 3. Hello World
 
-Beschreibe in Stichworten, wie du das Programm angelegt und gestartet hast.
+* Repository geklont und den Projektordner in VS Code geöffnet
+* Ordnerstruktur `src/main/java/kurs/hallo` im Verzeichnis `lab-00-setup` angelegt
+* Java-Datei `HelloWorld.java` erstellt und den Code für die Ausgabe von Name und aktuellem Datum (`LocalDate.now()`) geschrieben
+* Datei mit **Strg + S** gespeichert und das Programm über den **Run**-Button in VS Code ausgeführt
+* Ausgabe im integrierten Terminal überprüft und einen Screenshot davon erstellt
 
 ![Ausgabe von HalloWelt]<img width="1917" height="972" alt="hallo-welt png" src="https://github.com/user-attachments/assets/78827511-b720-446b-80f8-c836d3aa4aa8" />
 
