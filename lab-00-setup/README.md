@@ -23,7 +23,7 @@ Freigabe für `gjarz` erteilt: ja
 
 ## 3. Hello World
 
-Beschreibe in Stichworten, wie du das Programm angelegt und gestartet hast. Füge einen Screenshot der Ausgabe ein.
+Beschreibe in Stichworten, wie du das Programm angelegt und gestartet hast.
 
 ![Ausgabe von HalloWelt]<img width="1917" height="972" alt="hallo-welt png" src="https://github.com/user-attachments/assets/78827511-b720-446b-80f8-c836d3aa4aa8" />
 
@@ -36,8 +36,8 @@ Zeige hier, dass du die geforderten Elemente beherrschst: Überschriften, Listen
 
 | Problem | Lösung |
 |---|---|
-| | |
+| Maven Version konnte ich im Terminal nicht abrufen | satt mvn -version muss mann .\mvn -version schreiben |
 
 ## 6. Quellen und Hilfsmittel
 
-Nenne Webseiten, Mitschüler und KI-Werkzeuge, die du genutzt hast, und wofür.
+-Gemini (KI) um mir zu helfen die Maven Version abrufen zu können.
