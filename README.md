@@ -24,7 +24,7 @@ Jeder Lab-Ordner enthält zwei Dateien:
 
 ## Einmalige Einrichtung
 
-1. Installiere das **JDK 21** (zum Beispiel Eclipse Temurin), **Git** und **Visual Studio Code**.
+1. Installiere das **JDK 25** (zum Beispiel Eclipse Temurin), **Git** und **Visual Studio Code**.
 2. Installiere in VS Code die Erweiterungen aus `.vscode/extensions.json`. VS Code bietet sie beim Öffnen des Ordners automatisch an. Die wichtigste ist das *Extension Pack for Java*.
 3. Folge der Anleitung in [Lab 00](lab-00-setup/AUFGABE.md). Sie führt dich durch das Anlegen deines Repositories.
 

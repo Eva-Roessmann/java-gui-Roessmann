@@ -22,7 +22,7 @@ git --version
 mvn -version
 ```
 
-Das JDK muss mindestens Version 21 haben. Fehlt etwas, installiere es nach [VS Code und Tests](../materialien/vscode-und-tests.md).
+Das JDK muss mindestens Version 25 haben. Fehlt etwas, installiere es nach [VS Code und Tests](../materialien/vscode-und-tests.md).
 
 ### 2. Repository anlegen
 
@@ -67,7 +67,7 @@ git push
 
 ## Checkliste
 
-- [ ] `java -version` zeigt 21 oder höher.
+- [ ] `java -version` zeigt 25 oder höher.
 - [ ] Das Repository ist privat und für `gjarz` freigegeben.
 - [ ] `HalloWelt` läuft in VS Code.
 - [ ] Die `README.md` enthält alle geforderten Markdown-Elemente.

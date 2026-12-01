@@ -4,12 +4,12 @@
 
 | Werkzeug | Hinweis |
 |---|---|
-| JDK 21 | zum Beispiel *Eclipse Temurin 21*. Prüfe mit `java -version`. |
+| JDK 25 | zum Beispiel *Eclipse Temurin 25*. Prüfe mit `java -version`. |
 | Visual Studio Code | Erweiterungen aus `.vscode/extensions.json` installieren. Die wichtigste ist das *Extension Pack for Java*. |
 | Apache Maven | Installiere Maven und prüfe mit `mvn -version`. Unter Windows geht `winget install Apache.Maven`, unter Linux `sudo apt install maven`. |
 | Git | Prüfe mit `git --version`. |
 
-Zeigt `mvn -version` ein anderes Java als `java -version`, setzt du die Umgebungsvariable `JAVA_HOME` auf das JDK 21.
+Zeigt `mvn -version` ein anderes Java als `java -version`, setzt du die Umgebungsvariable `JAVA_HOME` auf das JDK 25.
 
 ## Ein Maven-Projekt verstehen
 
@@ -122,7 +122,7 @@ class MatheTest {
 |---|---|
 | `mvn` wird nicht gefunden | Maven ist nicht installiert oder nicht im `PATH`. Terminal neu starten. |
 | VS Code zeigt rote Fehler, obwohl alles stimmt | Führe *Java: Clean Java Language Server Workspace* aus (Befehlspalette `Strg+Shift+P`). |
-| `release version 21 not supported` | Dein JDK ist älter als 21. Installiere JDK 21 und setze `JAVA_HOME`. |
+| `release version 25 not supported` | Dein JDK ist älter als 25. Installiere JDK 25 und setze `JAVA_HOME`. |
 | Maven-Projekt wird nicht erkannt | Öffne den **Hauptordner** des Repositories, nicht einen Unterordner. |
 | Umlaute oder `€` erscheinen falsch | Starte das Programm im Terminal statt in der Debug-Konsole. Nutze unter Windows das *Windows Terminal*. Alternativ startest du Java mit `-Dstdout.encoding=UTF-8`. |
 | Tests werden nicht gefunden | Der Dateiname endet nicht auf `Test` oder die Datei liegt nicht in `src/test/java`. |
