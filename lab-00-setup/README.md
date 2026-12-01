@@ -34,7 +34,23 @@ Freigabe für `gjarz` erteilt: ja
 
 ## 4. Markdown-Elemente
 
-Zeige hier, dass du die geforderten Elemente beherrschst: Überschriften, Listen, Codeblock, Tabelle, Link und Bild.
+### Überschrift Ebene 3
+#### Überschrift Ebene 4
+
+**Nummerierte Liste (Ablauf im Labor):**
+1. Repository klonen
+2. Java-Klasse schreiben und testen
+3. Änderungen auf GitHub pushen
+
+**Nicht-nummerierte Liste (Verwendete Tools):**
+* Java (JDK)
+* Maven
+* Git
+
+**Codeblock mit Sprachangabe:**
+```java
+System.out.println("Hallo Welt!");
+```
 
 ## 5. Probleme und Lösungen
 
